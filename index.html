@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Русанівка — маленька Венеція Києва</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #20302d; background: #f2f7f5; }
+    header { padding: 64px 20px; text-align: center; color: white; background: linear-gradient(110deg, rgba(8,45,52,.82), rgba(13,79,86,.56)), url('https://minio.kyivcity.gov.ua/portal-guide/places/Q2tpUKLdjGdC5wBGu5mZXpG24TTcShl6HEzPbO3s.jpeg') center/cover; }
+    header h1 { margin: 0 0 8px; font-size: clamp(2.2rem, 6vw, 4rem); }
+    header p { margin: 0; font-size: 1.15rem; }
+    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 14px; background: #174c50; }
+    nav a { color: white; text-decoration: none; padding: 9px 14px; border-radius: 20px; }
+    nav a:hover, nav a.active { background: #d5eee5; color: #174c50; }
+    main { width: min(1050px, 92%); margin: 32px auto; }
+    .intro { text-align: center; max-width: 780px; margin: 0 auto 28px; }
+    h2 { color: #17656a; margin-top: 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+    .card { overflow: hidden; background: white; border-radius: 14px; box-shadow: 0 4px 18px rgba(20,60,55,.09); }
+    .card img { width: 100%; height: 190px; object-fit: cover; display: block; }
+    .card div { padding: 18px; }
+    .card h3 { margin-top: 0; color: #17656a; }
+    .button { display: inline-block; margin-top: 8px; padding: 10px 16px; border-radius: 7px; background: #17656a; color: white; text-decoration: none; }
+    .button:hover { background: #0e464a; }
+    .note { background: #e1f0ea; border-left: 5px solid #32917b; padding: 18px 20px; border-radius: 8px; margin: 28px 0; }
+    footer { margin-top: 44px; padding: 22px; text-align: center; background: #173d40; color: #e8f5f0; font-size: .9rem; }
+    footer a { color: #bce9d8; }
+    @media (max-width: 600px) { header { padding: 48px 16px; } nav a { padding: 8px 10px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Русанівка</h1>
+    <p>Зелений острів і «маленька Венеція» на лівому березі Києва</p>
+  </header>
+  <nav>
+    <a class="active" href="index.html">Головна</a>
+    <a href="history.html">Історія</a>
+    <a href="places.html">Місця та прогулянки</a>
+    <a href="facts.html">Цікаві факти</a>
+  </nav>
+  <main>
+    <section class="intro">
+      <h2>Місце, де місто зустрічається з водою</h2>
+      <p>Русанівка — житловий масив у Дніпровському районі Києва, відомий каналом, мостами, набережною, зеленими дворами та краєвидами на Дніпро. Її часто називають «Київською Венецією» — і варто лише пройтися вздовж води, щоб зрозуміти чому.</p>
+    </section>
+    <div class="grid">
+      <article class="card">
+        <img src="https://minio.kyivcity.gov.ua/portal-guide/places/wuTXOeOY6EYFWVD5Wzk9KmKoDNIcngzwHXfVa7R1.jpeg" alt="Русанівський канал і житлова забудова з висоти">
+        <div><h3>Острів серед міста</h3><p>Штучний канал відокремлює житловий масив від материкового берега.</p><a class="button" href="history.html">Дізнатися історію</a></div>
+      </article>
+      <article class="card">
+        <img src="https://minio.kyivcity.gov.ua/portal-guide/places/Q2tpUKLdjGdC5wBGu5mZXpG24TTcShl6HEzPbO3s.jpeg" alt="Нічна панорама Русанівки">
+        <div><h3>Вечірня Русанівка</h3><p>Підсвічені вулиці, вода та силуети будинків створюють впізнавану панораму району.</p><a class="button" href="places.html">Що подивитися</a></div>
+      </article>
+      <article class="card">
+        <img src="https://styler.rbc.ua/static/ckef/img/fontan2_1.jpg" alt="Фонтани на Русанівському каналі">
+        <div><h3>Канал і фонтани</h3><p>Водний простір став однією з головних візитівок Русанівки.</p><a class="button" href="facts.html">Цікаві подробиці</a></div>
+      </article>
+    </div>
+    <div class="note"><strong>Ідея для прогулянки:</strong> почни з Русанівської набережної, пройдися вздовж каналу, перетни один із пішохідних мостів і заверши прогулянку біля води на заході сонця.</div>
+  </main>
+  <footer>
+    <p>Навчальний інформаційний сайт «Русанівка — маленька Венеція Києва» · 2026</p>
+    <p>Фото: <a href="https://guide.kyivcity.gov.ua/places/ostriv-rusanivka">Портал Києва</a>, <a href="https://styler.rbc.ua/ukr/zhizn/kieve-otkryli-obnovlennyy-kaskad-fontanov-1499526397.html">RBC Україна</a>.</p>
+  </footer>
+</body>
+</html>
